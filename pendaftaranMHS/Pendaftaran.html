@@ -1,0 +1,65 @@
+<!doctype html>
+<option value="SI">Sistem Informasi</option>
+<option value="AK">Akuntansi</option>
+<option value="MK">Manajemen</option>
+</select>
+</div>
+
+
+<div class="row">
+<label>Alamat</label>
+<textarea name="alamat" rows="3"></textarea>
+</div>
+
+
+<div class="row">
+<label>Upload dokumen (pdf / image)</label>
+<input type="file" name="dokumen" accept="application/pdf,image/*" />
+<div id="preview-area"></div>
+</div>
+
+
+<div class="row actions">
+<button type="submit" id="submit-btn">Daftar</button>
+<div id="status" class="status"></div>
+</div>
+</form>
+</section>
+
+
+<!-- Admin Tab -->
+<section id="admin-section" class="tab hidden">
+<div class="admin-controls">
+<input id="search" placeholder="Cari nama / NISN / jurusan" />
+<button id="export-csv">Ekspor CSV</button>
+<button id="clear-all">Hapus Semua</button>
+</div>
+
+
+<table id="applicants-table">
+<thead>
+<tr>
+<th>ID</th>
+<th>Nama</th>
+<th>NISN</th>
+<th>Email</th>
+<th>Jurusan</th>
+<th>Tgl Daftar</th>
+<th>Aksi</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</section>
+</main>
+
+
+<footer>
+<small>Demo frontend-only — data tersimpan di browser (localStorage). Tidak untuk produksi.</small>
+</footer>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
